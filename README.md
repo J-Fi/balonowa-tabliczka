@@ -18,7 +18,12 @@ uvicorn app.main:app --reload
 pytest --cov=app
 ```
 
-## Wdrożenie na Heroku
+## Wdrożenie na GitHub Pages (obecny hosting)
+
+Każdy push na `main` uruchamia `.github/workflows/pages.yml`: najpierw testy (min. 80% pokrycia), potem publikacja folderu `static/`.
+Wymaga: Settings → Pages → Source: GitHub Actions. Na darmowym planie GitHub repozytorium musi być publiczne.
+
+## Wdrożenie na Heroku (opcjonalnie, gdy potrzebny backend)
 
 ```bash
 heroku login
